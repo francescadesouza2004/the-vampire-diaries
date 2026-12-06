@@ -1,181 +1,210 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Vampire Diaries</title>
-  
-  <!-- 1. Cargamos la fuente bonita desde Google Fonts -->
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Tipografías estilo gótico / serif clásico de la serie -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <h1> The Vampire Diaries </h1>
-    <p> Pocos meses después de que sus padres fallecieron en un accidente automovilístico, Elena Gilbert y su hermano,
+
+  <header class="hero-header">
+    <div class="container">
+      <p class="eyebrow">Mystic Falls • Virginia</p>
+      <h1>The Vampire Diaries</h1>
+      <p class="synopsis">
+        Pocos meses después de que sus padres fallecieran en un accidente automovilístico, Elena Gilbert y su hermano
         Jeremy tratan de mitigar la pena de su pérdida. Para Elena, una chica que fue muy popular y que está involucrada
         en su colegio y con sus amigos, le es difícil esconder su tristeza de los demás. Ella se encuentra extasiada con
         un nuevo estudiante apuesto y misterioso, Stefan, desconociendo que él es un vampiro de varios siglos de edad
-        que está tratando de hacer lo mejor para vivir en paz junto a los humanos. Su hermano, Damon por el contrario
-        encarna, el estereotipo de un vampiro incluyendo el ser violento y brutal. Los dos hermanos tienen una lucha por
+        que está tratando de hacer lo mejor para vivir en paz junto a los humanos. Su hermano, Damon, por el contrario,
+        encarna el estereotipo de un vampiro, incluyendo el ser violento y brutal. Los dos hermanos tienen una lucha por
         las almas de Elena y el resto de los residentes de una población pequeña de Virginia. Basada en la serie de
-        novela de L.J. Smith.</p>
-    <hr>
-    <h2>Personajes</h2>
-
-    <!-- Fila 1: 5 Personajes (Ancho ajustado al 18%) -->
-    <div style="display: flex; width: 100%; justify-content: space-between; gap: 15px; margin-bottom: 40px;">
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Elena Gilbert</p>
-            <img src="fotos/elena.jpg" alt="elena" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
-
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Stefan Salvatore</p>
-            <img src="fotos/stefan.jpg" alt="stefan" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
-
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Damon Salvatore</p>
-            <img src="fotos/damon.jpg" alt="damon" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
-
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Katerina Petrova</p>
-            <img src="fotos/katerina.jpg" alt="katerina" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
-
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Jeremy Gilbert</p>
-            <img src="fotos/jeremy.jpg" alt="jeremy" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
+        novelas de L.J. Smith.
+      </p>
     </div>
+  </header>
 
-    <!-- Fila 2: 5 Personajes (Ancho ajustado al 18%) -->
-    <div style="display: flex; width: 100%; justify-content: space-between; gap: 15px; margin-bottom: 40px;">
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Bonnie Bennett</p>
-            <img src="fotos/bonnie.jpg" alt="bonnie" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
+  <main class="container">
+    <hr class="blood-divider" />
 
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Caroline Forbes</p>
-            <img src="fotos/caroline.jpg" alt="caroline" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
+    <!-- SECCIÓN PERSONAJES -->
+    <section class="section-block">
+      <h2>Personajes</h2>
 
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Matt Donovan</p>
-            <img src="fotos/matt.jpg" alt="matt" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
+      <!-- Fila 1: 5 Personajes -->
+      <div class="characters-row row-5">
+        <article class="character-card">
+          <p class="character-name">Elena Gilbert</p>
+          <div class="photo-frame">
+            <img src="fotos/elena.jpg" alt="Elena Gilbert" />
+          </div>
+        </article>
 
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Tyler Loockwood</p>
-            <img src="fotos/tyler.jpg" alt="tyler" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
+        <article class="character-card">
+          <p class="character-name">Stefan Salvatore</p>
+          <div class="photo-frame">
+            <img src="fotos/stefan.jpg" alt="Stefan Salvatore" />
+          </div>
+        </article>
 
-        <div style="display: flex; flex-direction: column; align-items: center; width: 18%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Alexia Branson</p>
-            <img src="fotos/lexi.jpg" alt="lexi" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
-    </div>
+        <article class="character-card">
+          <p class="character-name">Damon Salvatore</p>
+          <div class="photo-frame">
+            <img src="fotos/damon.jpg" alt="Damon Salvatore" />
+          </div>
+        </article>
 
-    <!-- Fila 3: 3 Personajes (Mantenemos el 32% original) -->
-    <div style="display: flex; width: 100%; justify-content: space-between; gap: 15px;">
-        <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Niklaus Mikaelson</p>
-            <img src="fotos/niklaus.jpg" alt="niklaus" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
+        <article class="character-card">
+          <p class="character-name">Katerina Petrova</p>
+          <div class="photo-frame">
+            <img src="fotos/katerina.jpg" alt="Katerina Petrova" />
+          </div>
+        </article>
 
-        <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Rebekah Mikaelson</p>
-            <img src="fotos/rebekah.jpg" alt="rebekah" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
+        <article class="character-card">
+          <p class="character-name">Jeremy Gilbert</p>
+          <div class="photo-frame">
+            <img src="fotos/jeremy.jpg" alt="Jeremy Gilbert" />
+          </div>
+        </article>
+      </div>
 
-        <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-            <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">Elijah Mikaelson</p>
-            <img src="fotos/elijah.jpg" alt="elijah" style="width: 100%; height: auto; border-radius: 8px;">
-        </div>
-    </div>
-<hr> 
-<h2>Edits</h2>
-<!-- Contenedor principal de los videos -->
-<div style="display: flex; width: 100%; justify-content: space-between; gap: 15px;">
+      <!-- Fila 2: 5 Personajes -->
+      <div class="characters-row row-5">
+        <article class="character-card">
+          <p class="character-name">Bonnie Bennett</p>
+          <div class="photo-frame">
+            <img src="fotos/bonnie.jpg" alt="Bonnie Bennett" />
+          </div>
+        </article>
 
-    <!-- Bloque del Video 1 -->
-    <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-        <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">
-            
-        </p>
-        <!-- Etiqueta de video con controles para reproducir, pausar y volumen -->
-        <video controls style="width: 100%; height: auto; border-radius: 8px;">
-            <source src="videos/katerina.mp4" type="video/mp4">
+        <article class="character-card">
+          <p class="character-name">Caroline Forbes</p>
+          <div class="photo-frame">
+            <img src="fotos/caroline.jpg" alt="Caroline Forbes" />
+          </div>
+        </article>
+
+        <article class="character-card">
+          <p class="character-name">Matt Donovan</p>
+          <div class="photo-frame">
+            <img src="fotos/matt.jpg" alt="Matt Donovan" />
+          </div>
+        </article>
+
+        <article class="character-card">
+          <p class="character-name">Tyler Lockwood</p>
+          <div class="photo-frame">
+            <img src="fotos/tyler.jpg" alt="Tyler Lockwood" />
+          </div>
+        </article>
+
+        <article class="character-card">
+          <p class="character-name">Alexia Branson</p>
+          <div class="photo-frame">
+            <img src="fotos/lexi.jpg" alt="Alexia Branson" />
+          </div>
+        </article>
+      </div>
+
+      <!-- Fila 3: 3 Personajes (Los Originales) -->
+      <h3 class="originals-subtitle">Los Originales</h3>
+      <div class="characters-row row-3">
+        <article class="character-card original-card">
+          <p class="character-name">Niklaus Mikaelson</p>
+          <div class="photo-frame">
+            <img src="fotos/niklaus.jpg" alt="Niklaus Mikaelson" />
+          </div>
+        </article>
+
+        <article class="character-card original-card">
+          <p class="character-name">Rebekah Mikaelson</p>
+          <div class="photo-frame">
+            <img src="fotos/rebekah.jpg" alt="Rebekah Mikaelson" />
+          </div>
+        </article>
+
+        <article class="character-card original-card">
+          <p class="character-name">Elijah Mikaelson</p>
+          <div class="photo-frame">
+            <img src="fotos/elijah.jpg" alt="Elijah Mikaelson" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="blood-divider" />
+
+    <!-- SECCIÓN EDITS -->
+    <section class="section-block">
+      <h2>Edits</h2>
+
+      <!-- Fila 1 de Videos -->
+      <div class="videos-row">
+        <div class="video-card">
+          <p class="video-title">Katerina Petrova</p>
+          <video controls>
+            <source src="videos/katerina.mp4" type="video/mp4" />
             Tu navegador no soporta la etiqueta de video.
-        </video>
-    </div>
+          </video>
+        </div>
 
-    <!-- Bloque del Video 2 -->
-    <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-        <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">
-
-        </p>
-        <video controls style="width: 100%; height: auto; border-radius: 8px;">
-            <source src="videos/stefan.mp4" type="video/mp4">
+        <div class="video-card">
+          <p class="video-title">Stefan Salvatore</p>
+          <video controls>
+            <source src="videos/stefan.mp4" type="video/mp4" />
             Tu navegador no soporta la etiqueta de video.
-        </video>
-    </div>
+          </video>
+        </div>
 
-    <!-- Bloque del Video 3 -->
-    <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-        <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">
-          
-        </p>
-        <video controls style="width: 100%; height: auto; border-radius: 8px;">
-            <source src="videos/damon.mp4" type="video/mp4">
+        <div class="video-card">
+          <p class="video-title">Damon Salvatore</p>
+          <video controls>
+            <source src="videos/damon.mp4" type="video/mp4" />
             Tu navegador no soporta la etiqueta de video.
-        </video>
-    </div>
+          </video>
+        </div>
+      </div>
 
-</div>
-<br>
-
-<div style="display: flex; width: 100%; justify-content: space-between; gap: 15px;">
-
-    <!-- Bloque del Video 1 -->
-    <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-        <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">
-            
-        </p>
-        <!-- Etiqueta de video con controles para reproducir, pausar y volumen -->
-        <video controls style="width: 100%; height: auto; border-radius: 8px;">
-            <source src="videos/rebekah.mp4" type="video/mp4">
+      <!-- Fila 2 de Videos -->
+      <div class="videos-row">
+        <div class="video-card">
+          <p class="video-title">Rebekah Mikaelson</p>
+          <video controls>
+            <source src="videos/rebekah.mp4" type="video/mp4" />
             Tu navegador no soporta la etiqueta de video.
-        </video>
-    </div>
+          </video>
+        </div>
 
-    <!-- Bloque del Video 2 -->
-    <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-        <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">
-
-        </p>
-        <video controls style="width: 100%; height: auto; border-radius: 8px;">
-            <source src="videos/jeremy.mp4" type="video/mp4">
+        <div class="video-card">
+          <p class="video-title">Jeremy Gilbert</p>
+          <video controls>
+            <source src="videos/jeremy.mp4" type="video/mp4" />
             Tu navegador no soporta la etiqueta de video.
-        </video>
-    </div>
+          </video>
+        </div>
 
-    <!-- Bloque del Video 3 -->
-    <div style="display: flex; flex-direction: column; align-items: center; width: 32%;">
-        <p style="margin: 0 0 8px 0; font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 16px; color: #2c3e50; text-align: center;">
-            
-        </p>
-        <video controls style="width: 100%; height: auto; border-radius: 8px;">
-            <source src="videos/caroline.mp4" type="video/mp4">
+        <div class="video-card">
+          <p class="video-title">Caroline Forbes</p>
+          <video controls>
+            <source src="videos/caroline.mp4" type="video/mp4" />
             Tu navegador no soporta la etiqueta de video.
-        </video>
-    </div>
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
 
-</div>
-
+  <footer class="footer">
+    <p>“Amor, sangre y eternidad en Mystic Falls”</p>
+  </footer>
 
 </body>
 </html>
